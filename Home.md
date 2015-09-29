@@ -3,7 +3,7 @@
 Cascade Server User Conference 2015 talk.
 
  - [Google Slides](https://goo.gl/Juliie)
- - Presentation Links]
+ - Presentation Links
    - [Entity Relationship Diagram](http://www.hannonhill.com/news/blog/2011/cascade-server-entity-relationship-diagram.pdf)
    - [First demo](https://youtu.be/JdtYZhzgVq0)
    - [Template Publisher](http://help.hannonhill.com/discussions/how-do-i/14302-publish-all-template-relationships)
