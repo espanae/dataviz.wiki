@@ -2,7 +2,7 @@
 
 - General Tutorials
 
-  - [YouTube: Introduction to D3](https://youtu.be/8jvoTV54nXw
+  - [YouTube: Introduction to D3](https://youtu.be/8jvoTV54nXw)
     - [Code examples](https://github.com/curran/screencasts/tree/gh-pages/introToD3)
   - [Lynda: Data Visualization with D3.js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
   - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
