@@ -2,7 +2,7 @@
 
 - General Tutorials
 
-  - [lynda.com](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html) ()
+  - [lynda.com/D3js-tutorials/Data-Visualization-D3js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
   - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
 
 - Tree Diagrams
