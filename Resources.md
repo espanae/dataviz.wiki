@@ -13,8 +13,8 @@
 
 - Eyeo Festival
 
-- 2013, [For Example](https://vimeo.com/69448223)
-- 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
+  - 2013, [For Example](https://vimeo.com/69448223)
+  - 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
 
 ## JSON
 
