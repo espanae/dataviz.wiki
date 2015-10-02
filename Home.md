@@ -10,4 +10,4 @@
    - [Bl.ocks.org Template Diagram prototypes](http://bl.ocks.org/espanae)
    - [cascade_ws library](http://www.upstate.edu/cascade-admin/projects/web-services/oop/classes/index.php)
    - [Bl.ocks.org Zoomable Collapsible Tree](http://bl.ocks.org/robschmuecker/7880033)
-   - [D3 Resources](D3-Resources)
+   - [D3 Resources](https://github.com/espanae/dataviz/wiki/Resources)
