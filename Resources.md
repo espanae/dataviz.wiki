@@ -1,15 +1,15 @@
 ## [D3](http://d3js.org)
 
-- Tree Diagrams
-
-  - [Tutorial](http://www.d3noob.org/2014/01/tree-diagrams-in-d3js_11.html)
-  - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
-  - [Tree Layout](https://github.com/mbostock/d3/wiki/Tree-Layout)
-
 - General Tutorials
 
   - [Data Visualization with D3.js with Ray Villalobos]() (lynda.com)
   - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
+
+- Tree Diagrams
+
+  - [Tutorial](http://www.d3noob.org/2014/01/tree-diagrams-in-d3js_11.html)
+  - [Tree Layout documentation](https://github.com/mbostock/d3/wiki/Tree-Layout)
+  - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
 
 ### Eyeo Festival
 
