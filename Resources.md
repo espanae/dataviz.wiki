@@ -25,4 +25,6 @@
 
 ## Web Services
 
-- [Dr. Scriptlove, or How I Learned to Stop Worrying and Love Web Services](https://hannonhill.wistia.com/medias/4veiz58ubr)
+- cascade_ws library
+  - [Dr. Wing Ming Chan](http://hannonhill.wistia.com/medias/lrqqcnkumo)
+  - [Darren Denham & Mark Nokes](https://hannonhill.wistia.com/medias/4veiz58ubr)
