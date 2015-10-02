@@ -2,7 +2,7 @@
 
 - General Tutorials
 
-  - [Data Visualization with D3.js with Ray Villalobos]() (lynda.com)
+  - [lynda.com](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html) ()
   - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
 
 - Tree Diagrams
