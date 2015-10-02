@@ -11,6 +11,7 @@
 
   - [Tutorial](http://www.d3noob.org/2014/01/tree-diagrams-in-d3js_11.html)
   - [Example: Collapsible Tree](http://bl.ocks.org/mbostock/4339083)
+  - [Example: Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing](http://bl.ocks.org/robschmuecker/7880033)
   - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
   - [D3 Tree Layout](https://github.com/mbostock/d3/wiki/Tree-Layout)
 
