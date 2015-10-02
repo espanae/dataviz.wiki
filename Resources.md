@@ -16,8 +16,9 @@
 
 - Advanced
 
-  - Eyeo Festival 2013, [For Example](https://vimeo.com/69448223)
-  - Eyeo Festival 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
+  - Eyeo Festival 2013, [For Example](https://vimeo.com/69448223) (Vimeo)
+  - Eyeo Festival 2014, [Visualizing Algorithms](https://vimeo.com/112319901) (Vimeo)
+  - [Data Stories #22: NYT Graphics and D3 with Mike Bostock and Shan Carter](http://datastori.es/data-stories-22-nyt-graphics-and-d3-with-mike-bostock-and-shan-carter/) (Podcast)
 
 ## JSON
 
