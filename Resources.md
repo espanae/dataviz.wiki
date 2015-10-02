@@ -1,6 +1,6 @@
 ## Aggregation
 
-- [Chrome extension: JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
+- Chrome extension: [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
 
 ## D3
 
