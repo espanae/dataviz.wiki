@@ -22,7 +22,7 @@
 
 ## SVG
 
-- [Introduction to D3](https://github.com/curran/screencasts/tree/gh-pages/introToD3) and SVG
+- [Introduction to D3](https://github.com/curran/screencasts/tree/gh-pages/introToD3) (and SVG)
 
 ## Web Services
 
