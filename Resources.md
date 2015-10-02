@@ -26,5 +26,5 @@
 ## Web Services
 
 - cascade_ws library
-  - [Dr. Wing Ming Chan](http://hannonhill.wistia.com/medias/lrqqcnkumo)
-  - [Darren Denham & Mark Nokes](https://hannonhill.wistia.com/medias/4veiz58ubr)
+  - [Dr. Wing Ming Chan](http://hannonhill.wistia.com/medias/lrqqcnkumo) (video)
+  - [Darren Denham & Mark Nokes](https://hannonhill.wistia.com/medias/4veiz58ubr) (video)
