@@ -8,7 +8,7 @@
 - Tree Diagrams
 
   - [Tutorial](http://www.d3noob.org/2014/01/tree-diagrams-in-d3js_11.html)
-  - [Tree Layout documentation](https://github.com/mbostock/d3/wiki/Tree-Layout)
+  - [D3 documentation](https://github.com/mbostock/d3/wiki/Tree-Layout)
   - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
 
 - Advanced
