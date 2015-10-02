@@ -3,9 +3,9 @@
  - [Google Slides](https://goo.gl/Juliie)
  - Presentation Links
    - [Entity Relationship Diagram](http://www.hannonhill.com/news/blog/2011/cascade-server-entity-relationship-diagram.pdf)
-   - [First demo](https://youtu.be/JdtYZhzgVq0)
+   - [First demo](https://youtu.be/JdtYZhzgVq0) (video)
    - [Template Publisher](http://help.hannonhill.com/discussions/how-do-i/14302-publish-all-template-relationships)
-   - [Second demo](https://youtu.be/OEPjWZKC048)
+   - [Second demo](https://youtu.be/OEPjWZKC048) (video)
    - [Bl.ocks.org Collapsible Tree](http://bl.ocks.org/mbostock/4339083)
    - [Bl.ocks.org Template Diagram prototypes](http://bl.ocks.org/espanae)
    - [cascade_ws library](http://www.upstate.edu/cascade-admin/projects/web-services/oop/classes/index.php)
