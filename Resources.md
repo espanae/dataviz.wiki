@@ -1,5 +1,6 @@
-## [D3](http://d3js.org)
+## D3
 
+- [D3js.org](http://d3js.org)
 - General Tutorials
 
   - [Introduction to D3](https://youtu.be/8jvoTV54nXw) (YouTube)
@@ -13,7 +14,6 @@
   - [Example: Collapsible Tree](http://bl.ocks.org/mbostock/4339083)
   - [Example: Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing](http://bl.ocks.org/robschmuecker/7880033)
   - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
-  - [D3 Tree Layout](https://github.com/mbostock/d3/wiki/Tree-Layout)
 
 - Advanced
 
