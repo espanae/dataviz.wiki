@@ -2,7 +2,7 @@
 
 - General Tutorials
 
-  - [lynda.com Data Visualization with D3.js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
+  - [Lynda.com Data Visualization with D3.js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
   - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
 
 - Tree Diagrams
@@ -11,10 +11,10 @@
   - [Tree Layout documentation](https://github.com/mbostock/d3/wiki/Tree-Layout)
   - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
 
-- Eyeo Festival
+- Advanced
 
-  - 2013, [For Example](https://vimeo.com/69448223)
-  - 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
+  - Eyeo Festival 2013, [For Example](https://vimeo.com/69448223)
+  - Eyeo Festival 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
 
 ## JSON
 
