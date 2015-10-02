@@ -11,10 +11,10 @@
   - [Tree Layout documentation](https://github.com/mbostock/d3/wiki/Tree-Layout)
   - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
 
-### Eyeo Festival
+- Eyeo Festival
 
-- 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
 - 2013, [For Example](https://vimeo.com/69448223)
+- 2014, [Visualizing Algorithms](https://vimeo.com/112319901)
 
 ## JSON
 
