@@ -5,7 +5,7 @@
   - [Introduction to D3](https://youtu.be/8jvoTV54nXw) (YouTube)
     - [Code examples](https://github.com/curran/screencasts/tree/gh-pages/introToD3)
   - [Data Visualization with D3.js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)  (Lynda)
-  - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
+  - [D3 Fundamentals](http://alignedleft.com/tutorials/d3/fundamentals)
 
 - Tree Diagrams
 
