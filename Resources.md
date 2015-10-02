@@ -1,3 +1,7 @@
+## Aggregation
+
+- [Chrome extension: JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
+
 ## D3
 
 - [D3js.org website](http://d3js.org)
