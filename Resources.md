@@ -9,6 +9,7 @@
 
   - [Tutorial](http://www.d3noob.org/2014/01/tree-diagrams-in-d3js_11.html)
   - [D3 documentation](https://github.com/mbostock/d3/wiki/Tree-Layout)
+  - [Example: Collapsible Tree](http://bl.ocks.org/mbostock/4339083)
   - [Example: Reingold–Tilford Tree](http://bl.ocks.org/mbostock/4339184)
 
 - Advanced
