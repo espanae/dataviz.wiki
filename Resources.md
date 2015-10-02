@@ -2,7 +2,9 @@
 
 - General Tutorials
 
-  - [Lynda.com: Data Visualization with D3.js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
+  - [YouTube: Introduction to D3 (and SVG)](https://youtu.be/8jvoTV54nXw
+    - [Code examples](https://github.com/curran/screencasts/tree/gh-pages/introToD3)
+  - [Lynda: Data Visualization with D3.js](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
   - [D3 Tutorial](http://alignedleft.com/tutorials/d3/fundamentals)
 
 - Tree Diagrams
@@ -20,10 +22,6 @@
 ## JSON
 
 - Chrome extension: [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
-
-## SVG
-
-- [Introduction to D3](https://github.com/curran/screencasts/tree/gh-pages/introToD3) (and SVG)
 
 ## Web Services
 
